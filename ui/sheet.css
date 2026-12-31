@@ -1,0 +1,9 @@
+.sheet { width: min(44rem, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--line-strong); border-radius: 14px; background: var(--surface); color: var(--text); overflow-y: auto; overscroll-behavior: contain; }
+.sheet::backdrop { background: rgb(5 8 10 / .72); }
+.sheet-body { display: grid; gap: 1.25rem; padding: 1.2rem 1.3rem 1.4rem; }
+.sheet-head { display: flex; align-items: center; gap: .85rem; }
+.sheet-head > .glyph { width: 30px; height: 30px; color: var(--muted); }
+.sheet-head h2 { font-size: 1.35rem; line-height: 1.15; font-weight: 750; font-stretch: 85%; }
+.sheet-head p { color: var(--muted); font-size: .88rem; }
+.sheet-close { flex: none; width: 38px; height: 38px; margin-left: auto; padding: 0; border-radius: 50%; }
+@media (max-width: 760px) { .sheet-body { padding: 1rem .9rem 1.1rem; gap: 1rem; } }
